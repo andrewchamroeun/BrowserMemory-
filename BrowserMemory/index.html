@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple localStorage discovery lab.">
+    <meta name="author" content="Student">
+    <title>Browser Memory Lab</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Browser Memory Lab</h1>
+        <p>Save your favorite mythical creature!</p>
+
+        <label for="creatureInput">Mythical Creature:</label>
+        <input type="text" id="creatureInput" placeholder="Enter a creature">
+
+        <div class="buttons">
+            <button id="saveButton" type="button">Save</button>
+            <button id="loadButton" type="button">Load</button>
+            <button id="clearButton" type="button">Clear</button>
+        </div>
+
+        <p id="message" role="status" aria-live="polite">
+            Enter a creature to get started.
+        </p>
+    </main>
+</body>
+</html>
